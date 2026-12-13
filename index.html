@@ -4,11 +4,14 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Object Detection (Browser)</title>
+  <meta name="description" content="Detect objects live from your webcam, right in your browser. Switch between COCO-SSD, YOLOv8n and DETR-ResNet-50 and compare how each one finds and labels what it sees." />
+  <link rel="canonical" href="https://ghoshsrinjoy.github.io/object-detect-demo/" />
   <style>
     :root{--ink:#e5e7eb;--muted:#93c5fd;--ring:#22d3ee}
     *{box-sizing:border-box}
     body{margin:0;background:#0b1220;color:var(--ink);font:14px/1.45 system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial}
     header{padding:10px 14px;border-bottom:1px solid #1f2937;background:#0f172a}
+    header h1{margin:0;font:inherit;font-weight:700}
     .wrap{max-width:980px;margin:16px auto;padding:0 12px;display:grid;gap:12px}
     .panel{background:#0f172a;border:1px solid #1f2937;border-radius:14px;padding:12px}
     .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
@@ -25,9 +28,17 @@
   <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.16.0/dist/tf.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs-backend-webgl@4.16.0/dist/tf-backend-webgl.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd@2.2.2/dist/coco-ssd.min.js"></script>
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VJ1ZCYY7J7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VJ1ZCYY7J7');
+  </script>
 </head>
 <body>
-  <header><strong>Object Detection (Client-side)</strong></header>
+  <header><h1>Object Detection (Client-side)</h1></header>
 
   <main class="wrap">
     <div class="panel row">
